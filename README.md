@@ -32,8 +32,6 @@ Use it to answer:
 
 Most commands parse source only. `cost` runs an entry file with `python -X importtime` to measure startup imports.
 
-Command names, output, and JSON fields may change between releases.
-
 Requires Python 3.10 or newer.
 
 ## Install
